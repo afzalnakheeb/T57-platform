@@ -117,8 +117,8 @@
 "Global Food Market Board": "Papan Pasaran Makanan Global",
 "See the world's food prices move": "Pantau pergerakan harga makanan dunia",
 "Benchmarks for the staples the world trades, from the FAO and the World Bank. Teal is up on the month, amber is down.": "Penanda aras bagi makanan ruji yang didagangkan di seluruh dunia, daripada FAO dan Bank Dunia. Biru kehijauan bermaksud naik berbanding bulan lalu, kuning ambar bermaksud turun.",
-"<span class=\"live-dot\" aria-hidden=\"true\"></span>Latest data: September 2026<br><span>FAO, 2 Oct 2026 · World Bank Pink Sheet, 2 Oct 2026</span>": "<span class=\"live-dot\" aria-hidden=\"true\"></span>Data terkini: September 2026<br><span>FAO, 2 Okt 2026 · World Bank Pink Sheet, 2 Okt 2026</span>",
-"FAO Food Price Index and sub-indices, nominal, 2014–2016 = 100. Monthly, January 2024 to September 2026.": "Indeks Harga Makanan FAO dan sub-indeksnya, nominal, 2014–2016 = 100. Bulanan, Januari 2024 hingga September 2026.",
+"<span class=\"live-dot\" aria-hidden=\"true\"></span>Latest data: November 2026<br><span>FAO, 4 Dec 2026 · World Bank Pink Sheet (September prices), 2 Oct 2026</span>": "<span class=\"live-dot\" aria-hidden=\"true\"></span>Data terkini: November 2026<br><span>FAO, 4 Dis 2026 · World Bank Pink Sheet (harga September), 2 Okt 2026</span>",
+"FAO Food Price Index and sub-indices, nominal, 2014–2016 = 100. Monthly, January 2024 to November 2026.": "Indeks Harga Makanan FAO dan sub-indeksnya, nominal, 2014–2016 = 100. Bulanan, Januari 2024 hingga November 2026.",
 "Biggest moves this month": "Pergerakan terbesar bulan ini",
 "World Bank Pink Sheet, September 2026 against August 2026.": "World Bank Pink Sheet, September 2026 berbanding Ogos 2026.",
 "Price map: September 2026, change on August": "Peta harga: September 2026, perubahan berbanding Ogos",
@@ -182,7 +182,7 @@
 "Where T57 uses AI": "Di mana T57 menggunakan AI",
 "Example T57 Passport, illustrative": "Contoh Pasport T57, ilustrasi",
 "Choose an index": "Pilih indeks",
-"FAO price index, monthly, January 2024 to September 2026": "Indeks harga FAO, bulanan, Januari 2024 hingga September 2026",
+"FAO price index, monthly, January 2024 to November 2026": "Indeks harga FAO, bulanan, Januari 2024 hingga November 2026",
 "Institutions and forums": "Institusi dan forum",
 "FAO Food Price Index": "Indeks Harga Makanan FAO",
 "+5.8% on a year earlier": "+5.8% berbanding setahun lalu",
@@ -256,7 +256,7 @@
 "Working with the institutions that shape food trade": "Bekerjasama dengan institusi yang membentuk perdagangan makanan",
 "Retail, HoReCa &amp; Enterprise Buyers": "Pembeli Runcit, HoReCa &amp; Perusahaan",
 "Apply to join": "Mohon untuk menyertai",
-"Global food prices, September 2026": "Harga makanan global, September 2026",
+"Global food prices, November 2026": "Harga makanan global, November 2026",
 "Global food prices": "Harga makanan global",
-"September 2026 · FAO and World Bank": "September 2026 · FAO dan Bank Dunia"
+"FAO, November 2026 · World Bank, September 2026": "FAO, November 2026 · Bank Dunia, September 2026"
 }

@@ -43,7 +43,9 @@
 2026-06,130.1,130.5,116.9,110.0,192.0,90.0
 2026-07,131.7,129.4,116.6,113.8,195.7,95.0
 2026-08,134.0,129.3,119.2,116.8,196.9,107.4
-2026-09,136.0,127.9,119.1,122.8,198.6,114.0`.split('\n').map(r => r.split(','));
+2026-09,135.6,127.9,119.1,122.8,198.6,114.0
+2026-10,133.7,125.5,118.1,116.8,199.3,121.3
+2026-11,132.0,124.8,119.7,113.6,198.3,109.5`.split('\n').map(r => r.split(','));
   const FAO_SERIES = [['Food Price Index', 1], ['Cereals', 4], ['Vegetable oils', 5], ['Dairy', 3], ['Meat', 2], ['Sugar', 6]];
   // World Bank Pink Sheet, 2 Oct 2026: nominal US$ prices, [name, group, unit, Aug 2026, Sep 2026].
   const PINK = [
@@ -406,7 +408,7 @@
       const lm = (v[v.length - 1] - v[v.length - 2]) / v[v.length - 2] * 100, ly = (v[v.length - 1] - v[v.length - 13]) / v[v.length - 13] * 100;
       document.querySelector('[data-chart-v]').textContent = num(v[v.length - 1].toFixed(1));
       const cd = document.querySelector('[data-chart-d]'); cd.innerHTML = `<em class="${dir(lm)}">${sign(lm)}</em> ${tx('on the month')} · <em class="${dir(ly)}">${sign(ly)}</em> ${tx('on the year')}`;
-      svg.setAttribute('aria-label', `FAO ${FAO_SERIES[i][0]}, monthly, January 2024 to September 2026. Latest ${v[v.length - 1].toFixed(1)}.`);
+      svg.setAttribute('aria-label', `FAO ${FAO_SERIES[i][0]}, monthly, January 2024 to November 2026. Latest ${v[v.length - 1].toFixed(1)}.`);
       tabs.querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-selected', k === i));
       svg.onpointermove = e => { const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * W, k = Math.max(0, Math.min(v.length - 1, Math.round((x - L) / (W - L - Rr) * (v.length - 1))));
         const cx = X(k), cy = Y(v[k]); svg.querySelector('.cross').setAttribute('x1', cx); svg.querySelector('.cross').setAttribute('x2', cx); const hv = svg.querySelector('.hov'); hv.setAttribute('cx', cx); hv.setAttribute('cy', cy);
