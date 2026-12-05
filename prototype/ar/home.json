@@ -110,8 +110,8 @@
 "Global Food Market Board": "لوحة أسواق الغذاء العالمية",
 "See the world's food prices move": "أسعار الغذاء في العالم لحظة بلحظة",
 "Benchmarks for the staples the world trades, from the FAO and the World Bank. Teal is up on the month, amber is down.": "الأسعار المرجعية لأهم السلع الغذائية المتداولة عالميًا، من الفاو والبنك الدولي. الفيروزي يعني ارتفاعًا خلال الشهر، والكهرماني انخفاضًا.",
-"<span class=\"live-dot\" aria-hidden=\"true\"></span>Latest data: September 2026<br><span>FAO, 2 Oct 2026 · World Bank Pink Sheet, 2 Oct 2026</span>": "<span class=\"live-dot\" aria-hidden=\"true\"></span>أحدث البيانات: سبتمبر 2026<br><span>الفاو، 2 أكتوبر 2026 · نشرة أسعار السلع للبنك الدولي، 2 أكتوبر 2026</span>",
-"FAO Food Price Index and sub-indices, nominal, 2014–2016 = 100. Monthly, January 2024 to September 2026.": "مؤشر الفاو لأسعار الغذاء ومؤشراته الفرعية، بالقيم الاسمية، 2014–2016 = 100. شهريًا من يناير 2024 إلى سبتمبر 2026.",
+"<span class=\"live-dot\" aria-hidden=\"true\"></span>Latest data: November 2026<br><span>FAO, 4 Dec 2026 · World Bank Pink Sheet (September prices), 2 Oct 2026</span>": "<span class=\"live-dot\" aria-hidden=\"true\"></span>أحدث البيانات: نوفمبر 2026<br><span>الفاو، 4 ديسمبر 2026 · نشرة أسعار السلع للبنك الدولي (أسعار سبتمبر)، 2 أكتوبر 2026</span>",
+"FAO Food Price Index and sub-indices, nominal, 2014–2016 = 100. Monthly, January 2024 to November 2026.": "مؤشر الفاو لأسعار الغذاء ومؤشراته الفرعية، بالقيم الاسمية، 2014–2016 = 100. شهريًا من يناير 2024 إلى نوفمبر 2026.",
 "Biggest moves this month": "الأكثر تحركًا هذا الشهر",
 "World Bank Pink Sheet, September 2026 against August 2026.": "نشرة أسعار السلع للبنك الدولي، سبتمبر 2026 مقارنة بأغسطس 2026.",
 "Price map: September 2026, change on August": "خريطة الأسعار: سبتمبر 2026، التغير عن أغسطس",
@@ -157,7 +157,7 @@
 "Where T57 uses AI": "أين يعمل الذكاء الاصطناعي في T57",
 "Example T57 Passport, illustrative": "مثال توضيحي لجواز T57",
 "Choose an index": "اختر مؤشرًا",
-"FAO price index, monthly, January 2024 to September 2026": "مؤشر الفاو للأسعار، شهريًا، من يناير 2024 إلى سبتمبر 2026",
+"FAO price index, monthly, January 2024 to November 2026": "مؤشر الفاو للأسعار، شهريًا، من يناير 2024 إلى نوفمبر 2026",
 "Institutions and forums": "المؤسسات والمنتديات",
 "FAO Food Price Index": "مؤشر الفاو لأسعار الغذاء",
 "+5.8% on a year earlier": "+5.8% عن العام السابق",
@@ -229,7 +229,7 @@
 "Working with the institutions that shape food trade": "نعمل مع المؤسسات المؤثرة في تجارة الغذاء",
 "Retail, HoReCa &amp; Enterprise Buyers": "مشترو التجزئة والفنادق والمطاعم والشركات",
 "Apply to join": "قدّم طلب الانضمام",
-"Global food prices, September 2026": "أسعار الغذاء العالمية، سبتمبر 2026",
+"Global food prices, November 2026": "أسعار الغذاء العالمية، نوفمبر 2026",
 "Global food prices": "أسعار الغذاء العالمية",
-"September 2026 · FAO and World Bank": "سبتمبر 2026 · الفاو والبنك الدولي"
+"FAO, November 2026 · World Bank, September 2026": "الفاو، نوفمبر 2026 · البنك الدولي، سبتمبر 2026"
 }

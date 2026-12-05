@@ -117,8 +117,8 @@
 "Global Food Market Board": "Küresel Gıda Piyasası Panosu",
 "See the world's food prices move": "Dünya gıda fiyatlarının hareketini izleyin",
 "Benchmarks for the staples the world trades, from the FAO and the World Bank. Teal is up on the month, amber is down.": "Dünyanın ticaretini yaptığı temel ürünler için FAO ve Dünya Bankası referans fiyatları. Turkuaz aylık artışı, kehribar rengi düşüşü gösterir.",
-"<span class=\"live-dot\" aria-hidden=\"true\"></span>Latest data: September 2026<br><span>FAO, 2 Oct 2026 · World Bank Pink Sheet, 2 Oct 2026</span>": "<span class=\"live-dot\" aria-hidden=\"true\"></span>Son veriler: Eylül 2026<br><span>FAO, 2 Ekim 2026 · Dünya Bankası Pink Sheet, 2 Ekim 2026</span>",
-"FAO Food Price Index and sub-indices, nominal, 2014–2016 = 100. Monthly, January 2024 to September 2026.": "FAO Gıda Fiyat Endeksi ve alt endeksleri, nominal, 2014–2016 = 100. Aylık, Ocak 2024 – Eylül 2026.",
+"<span class=\"live-dot\" aria-hidden=\"true\"></span>Latest data: November 2026<br><span>FAO, 4 Dec 2026 · World Bank Pink Sheet (September prices), 2 Oct 2026</span>": "<span class=\"live-dot\" aria-hidden=\"true\"></span>Son veriler: Kasım 2026<br><span>FAO, 4 Aralık 2026 · Dünya Bankası Pink Sheet (Eylül fiyatları), 2 Ekim 2026</span>",
+"FAO Food Price Index and sub-indices, nominal, 2014–2016 = 100. Monthly, January 2024 to November 2026.": "FAO Gıda Fiyat Endeksi ve alt endeksleri, nominal, 2014–2016 = 100. Aylık, Ocak 2024 – Kasım 2026.",
 "Biggest moves this month": "Bu ayın en büyük hareketleri",
 "World Bank Pink Sheet, September 2026 against August 2026.": "Dünya Bankası Pink Sheet, Eylül 2026'nın Ağustos 2026'ya göre değişimi.",
 "Price map: September 2026, change on August": "Fiyat haritası: Eylül 2026, Ağustos'a göre değişim",
@@ -182,7 +182,7 @@
 "Where T57 uses AI": "T57 yapay zekâyı nerede kullanıyor",
 "Example T57 Passport, illustrative": "Örnek T57 Pasaportu, temsilîdir",
 "Choose an index": "Bir endeks seçin",
-"FAO price index, monthly, January 2024 to September 2026": "FAO fiyat endeksi, aylık, Ocak 2024 – Eylül 2026",
+"FAO price index, monthly, January 2024 to November 2026": "FAO fiyat endeksi, aylık, Ocak 2024 – Kasım 2026",
 "Institutions and forums": "Kurumlar ve forumlar",
 "FAO Food Price Index": "FAO Gıda Fiyat Endeksi",
 "+5.8% on a year earlier": "Bir yıl öncesine göre +%5,8",
@@ -255,7 +255,7 @@
 "Working with the institutions that shape food trade": "Gıda ticaretine yön veren kurumlarla birlikte çalışıyoruz",
 "Retail, HoReCa &amp; Enterprise Buyers": "Perakende, HoReCa ve Kurumsal Alıcılar",
 "Apply to join": "Katılmak için başvurun",
-"Global food prices, September 2026": "Küresel gıda fiyatları, Eylül 2026",
+"Global food prices, November 2026": "Küresel gıda fiyatları, Kasım 2026",
 "Global food prices": "Küresel gıda fiyatları",
-"September 2026 · FAO and World Bank": "Eylül 2026 · FAO ve Dünya Bankası"
+"FAO, November 2026 · World Bank, September 2026": "FAO, Kasım 2026 · Dünya Bankası, Eylül 2026"
 }
