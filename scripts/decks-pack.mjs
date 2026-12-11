@@ -30,11 +30,13 @@ html = html.replace(/(["'])(img\/[^"']+)\1/g, (_, q, ref) => {
   return q + uris[ref] + q;
 });
 
-// Narration, encrypted for the browser.
+// Narration, encrypted for the browser: data-vo="vo/…" attributes, and "vo/….mp3" strings a page's own
+// script names (such a page reads the decrypted copy from window.T57VO[ref] once window.T57VOready settles).
 const out = path.join('public', 'video', folder);
 fs.mkdirSync(out, { recursive: true });
 const voice = {};
-for (const [, ref] of html.matchAll(/data-vo="(vo\/[^"]+)"/g)) {
+const refs = [...html.matchAll(/data-vo="(vo\/[^"]+)"/g), ...html.matchAll(/["'](vo\/[^"']+\.mp3)["']/g)];
+for (const [, ref] of refs) {
   if (voice[ref]) continue;
   const name = `${id}-${path.basename(ref, path.extname(ref))}.enc`;
   const iv = crypto.randomBytes(16);
@@ -42,13 +44,14 @@ for (const [, ref] of html.matchAll(/data-vo="(vo\/[^"]+)"/g)) {
   fs.writeFileSync(path.join(out, name), Buffer.concat([iv, c.update(fs.readFileSync(path.join(dir, ref))), c.final()]));
   voice[ref] = `/video/${folder}/${name}`;
 }
-const loader = `<script>(async()=>{
+const loader = `<script>window.T57VO={};window.T57VOready=(async()=>{
 const map=${JSON.stringify(voice)};
 const k=await crypto.subtle.importKey('raw',Uint8Array.from(atob(${JSON.stringify(key.toString('base64'))}),c=>c.charCodeAt(0)),'AES-CTR',false,['decrypt']);
 await Promise.all(Object.entries(map).map(async([ref,src])=>{try{
 const buf=await (await fetch(src)).arrayBuffer();
 const mp3=await crypto.subtle.decrypt({name:'AES-CTR',counter:new Uint8Array(buf,0,16),length:128},k,new Uint8Array(buf,16));
 const url=URL.createObjectURL(new Blob([mp3],{type:'audio/mpeg'}));
+window.T57VO[ref]=url;
 document.querySelectorAll('[data-vo="'+ref+'"]').forEach(s=>s.dataset.vo=url);
 }catch(e){}}));
 })()</script>`;
