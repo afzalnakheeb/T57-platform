@@ -39,6 +39,22 @@ export const FOLDERS: Folder[] = [
     ],
   },
   {
+    id: 'brunei', eyebrow: 'Folder · Brunei Darussalam',
+    title: 'Brunei Darussalam: small in size, central in food',
+    summary: 'How Brunei can become the trusted hub of ASEAN food trade with T57: the narrated presentation and a short film.',
+    pinEnv: 'DECK_BRUNEI_PIN', keyEnv: 'DECK_BRUNEI_KEY',
+    og: { image: '/img/og-brunei.jpg', title: 'T57 · Brunei Darussalam · Deck and film',
+      text: 'Small in size, central in food. Private: open with the PIN from T57.' },
+    items: [
+      { kind: 'deck', id: 'brunei-deck', title: 'Brunei Darussalam: Asia’s food trade hub',
+        summary: 'Bandar Seri Begawan as the trusted node of ASEAN food trade: the gap, the three rings of reach, local gains, the USD 150M programme and how Brunei joins. Animated and narrated: press “Play the presentation”.',
+        meta: '24 slides plus appendix · narrated, about 8 minutes' },
+      { kind: 'film', id: 'brunei-film', title: 'Small in size, central in food', src: '/video/brunei/brunei-film.enc',
+        summary: 'A short narrated film on what T57 can mean for Brunei’s food security, jobs and place in Asian food trade.',
+        meta: '2:36 · English' },
+    ],
+  },
+  {
     id: 'invest', eyebrow: 'Folder · Investors',
     title: 'T57 USD 10M Round',
     summary: 'The investor presentation for T57’s USD 10M round: the problem, how T57 solves it, the food security goal, traction, financials, returns, the team and the ask.',
