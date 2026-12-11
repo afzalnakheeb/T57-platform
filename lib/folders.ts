@@ -41,11 +41,14 @@ export const FOLDERS: Folder[] = [
   {
     id: 'brunei', eyebrow: 'Folder · Brunei Darussalam',
     title: 'Brunei Darussalam: small in size, central in food',
-    summary: 'How Brunei can become the trusted hub of ASEAN food trade with T57: the narrated presentation and a short film.',
+    summary: 'How Brunei can become the trusted hub of ASEAN food trade with T57: a five-minute national impact summary, the full narrated presentation and a short film.',
     pinEnv: 'DECK_BRUNEI_PIN', keyEnv: 'DECK_BRUNEI_KEY',
-    og: { image: '/img/og-brunei.jpg', title: 'T57 · Brunei Darussalam · Deck and film',
+    og: { image: '/img/og-brunei.jpg', title: 'T57 · Brunei Darussalam · Presentations and film',
       text: 'Small in size, central in food. Private: open with the PIN from T57.' },
     items: [
+      { kind: 'deck', id: 'brunei-impact', title: 'Brunei national impact: the summary',
+        summary: 'The bird’s-eye view in about five minutes: what T57 is, and what it can mean for Brunei’s food security, jobs, small businesses and wider economy. Animated and narrated: press play and watch.',
+        meta: '13 slides · narrated, about 5 minutes' },
       { kind: 'deck', id: 'brunei-deck', title: 'Brunei Darussalam: Asia’s food trade hub',
         summary: 'Bandar Seri Begawan as the trusted node of ASEAN food trade: the gap, the three rings of reach, local gains, the USD 150M programme and how Brunei joins. Animated and narrated: press “Play the presentation”.',
         meta: '24 slides plus appendix · narrated, about 8 minutes' },
